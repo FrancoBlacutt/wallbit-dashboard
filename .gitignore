@@ -1,0 +1,33 @@
+# Dependencies
+**/node_modules/
+
+# Builds
+web/.next/
+web/out/
+web/build/
+mobile/dist/
+mobile/.expo/
+mobile/web-build/
+
+# Vercel
+**/.vercel/
+
+# Env / secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+**/*.log
+**/npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# TypeScript
+**/*.tsbuildinfo
+**/expo-env.d.ts
+**/next-env.d.ts
